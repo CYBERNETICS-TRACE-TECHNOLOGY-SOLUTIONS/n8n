@@ -1,0 +1,5 @@
+{
+	"name": "n8n-ops",
+	"version": "0.1.0",
+	"description": "Operating skills for running n8n with AI agents: daily triage, template-first builds, safe changes, third-party skill intake."
+}

@@ -1,0 +1,109 @@
+{
+	"version": 1,
+	"sources": [
+		{
+			"name": "agentskills",
+			"url": "https://github.com/agentskills/agentskills",
+			"commit": "83021e2be457a9b6679148719c1f6074f0ad975e",
+			"license": "Apache-2.0",
+			"tier": "T0",
+			"role": "Agent Skills specification and the skills-ref validator"
+		},
+		{
+			"name": "agents-md",
+			"url": "https://github.com/agentsmd/agents.md",
+			"commit": "d001185d792eb6402a58e4cbef1c228b309ec25d",
+			"license": "MIT",
+			"tier": "T0",
+			"role": "AGENTS.md format"
+		},
+		{
+			"name": "vercel-skills",
+			"url": "https://github.com/vercel-labs/skills",
+			"commit": "71e158fd4abf3aa2f1c9d51d06e83d74a1cfa862",
+			"license": "MIT",
+			"tier": "T1",
+			"role": "skills CLI: install, lock and update skills"
+		},
+		{
+			"name": "n8n-mcp",
+			"url": "https://github.com/czlonkowski/n8n-mcp",
+			"commit": "12fa823e7c5053fb3d739394ac2cb81400688846",
+			"license": "MIT",
+			"tier": "T1",
+			"role": "MCP server: node documentation, validation, workflow management"
+		},
+		{
+			"name": "n8n-skills",
+			"url": "https://github.com/czlonkowski/n8n-skills",
+			"commit": "ecdeca6f760b56bb1b11c0a7c961f11b69cb87d5",
+			"license": "MIT",
+			"tier": "T2",
+			"role": "Skill pack for building n8n workflows with n8n-mcp"
+		},
+		{
+			"name": "agentic-awesome-skills",
+			"url": "https://github.com/sickn33/agentic-awesome-skills",
+			"commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+			"license": "MIT (code), separate LICENSE-CONTENT; imported skills keep their own licences",
+			"tier": "T3",
+			"role": "Skill catalogue; cherry-pick through intake review only"
+		},
+		{
+			"name": "agency-agents",
+			"url": "https://github.com/msitarzewski/agency-agents",
+			"commit": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+			"license": "MIT",
+			"tier": "T3",
+			"role": "Subagent catalogue; cherry-pick through intake review only"
+		},
+		{
+			"name": "awesome-codex-subagents",
+			"url": "https://github.com/VoltAgent/awesome-codex-subagents",
+			"commit": "9abe3279a0aa4ee518381af800ca1062398f5433",
+			"license": "MIT",
+			"tier": "T3",
+			"role": "Codex subagent catalogue; reference for role design"
+		},
+		{
+			"name": "n8n-workflows",
+			"url": "https://github.com/Zie619/n8n-workflows",
+			"commit": "94007c1445d9258a7da116646b79473e7c7c3282",
+			"license": "MIT",
+			"tier": "T4",
+			"role": "Workflow JSON corpus with a local search server"
+		},
+		{
+			"name": "awesome-n8n-templates",
+			"url": "https://github.com/GhostMachine-ai/awesome-n8n-templates",
+			"commit": "827110332c21cbe000ab13f6d292d5adb1f1f8db",
+			"license": "CC-BY-4.0",
+			"tier": "T4",
+			"role": "Workflow template corpus"
+		},
+		{
+			"name": "n8n-ai-automations",
+			"url": "https://github.com/lucaswalter/n8n-ai-automations",
+			"commit": "57e1527902b8447e6cd3374d00237a34d3193e0b",
+			"license": "none found in repository",
+			"tier": "T4",
+			"role": "AI-agent workflow corpus"
+		},
+		{
+			"name": "n8n-docs",
+			"url": "https://github.com/GhostMachine-ai/n8n-docs",
+			"commit": "57a82c12cc31eb9b22f92a1b8a78a9b7784fe967",
+			"license": "see LICENSE.md (Commons Clause condition)",
+			"tier": "T4",
+			"role": "n8n documentation source; grep corpus"
+		},
+		{
+			"name": "n8n-hosting",
+			"url": "https://github.com/n8n-io/n8n-hosting",
+			"commit": "8f3103d938b021d0ca8fe9a32de15919b8494e0b",
+			"license": "MIT",
+			"tier": "T5",
+			"role": "Self-hosting recipes: compose, Helm, Kubernetes, ECS"
+		}
+	]
+}
